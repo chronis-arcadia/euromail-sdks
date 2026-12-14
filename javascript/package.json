@@ -6,6 +6,14 @@
   "author": "Arcaniz LLC",
   "homepage": "https://euromail.net",
   "documentation": "https://euromail.net/docs/sdk",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chronis-arcadia/euromail-sdks.git",
+    "directory": "javascript"
+  },
+  "bugs": {
+    "url": "https://github.com/chronis-arcadia/euromail-sdks/issues"
+  },
   "keywords": [
     "euromail",
     "transactional-email",

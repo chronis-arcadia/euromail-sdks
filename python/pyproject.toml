@@ -24,6 +24,8 @@ dependencies = []
 Homepage = "https://euromail.net"
 Documentation = "https://euromail.net/docs/sdk"
 "API Reference" = "https://euromail.net/docs/sending"
+Repository = "https://github.com/chronis-arcadia/euromail-sdks"
+Issues = "https://github.com/chronis-arcadia/euromail-sdks/issues"
 
 [tool.setuptools]
 packages = ["euromail_sdk"]

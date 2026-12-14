@@ -37,4 +37,4 @@ Source lives in `python/euromail_sdk`. Keep both the synchronous and asynchronou
 - Keep generated archives and local configuration out of Git.
 - For a [bug report](https://github.com/chronis-arcadia/euromail-sdks/issues), include the package version, runtime version and a minimal example. Remove keys, message contents, recipient addresses and webhook signatures.
 
-The two SDKs have independent versions. Local packaging commands produce archives only. Package publication is a separate maintainer action.
+The two SDKs have independent versions. Local packaging commands produce archives only. Maintainers can follow the [release guide](RELEASING.md) to check the three archives and publish selected versions manually.

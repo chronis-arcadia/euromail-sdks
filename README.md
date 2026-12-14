@@ -1,8 +1,8 @@
 # EuroMail SDKs
 
-Official server-side clients for [EuroMail.net](https://euromail.net). Send transactional email, schedule messages, check delivery and verify signed webhooks. Both SDKs use their runtime's standard library and have no runtime dependencies.
+This is the official source for the [EuroMail.net](https://euromail.net) server SDKs and CLI. Send transactional email, schedule messages, check delivery and verify signed webhooks. Both SDKs use their runtime's standard library and have no runtime dependencies.
 
-[Developer guide](https://euromail.net/docs/sdk) · [API reference](https://euromail.net/docs/sending) · [Examples](examples/README.md) · [Contributing](CONTRIBUTING.md)
+[Developer guide](https://euromail.net/docs/sdk) · [API reference](https://euromail.net/docs/sending) · [Examples](examples/README.md) · [Contributing](CONTRIBUTING.md) · [Releases](RELEASING.md)
 
 ## Choose your SDK
 

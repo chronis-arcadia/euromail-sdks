@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "euromail-sdk"
-version = "0.1.0"
+version = "0.1.1"
 description = "Official EuroMail.net Python SDK for transactional email, templates, webhooks and Inbox access"
 authors = [{ name = "Arcaniz LLC" }]
 license = "MIT"

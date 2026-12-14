@@ -2,7 +2,7 @@
 
 The official [EuroMail.net](https://euromail.net) SDK for Python 3.10 and later. Send transactional email, check delivery, manage templates and read authorized Inbox messages. Both the synchronous and asynchronous clients use the standard library.
 
-[SDK guide](https://euromail.net/docs/sdk) · [Sending API](https://euromail.net/docs/sending) · [Webhooks](https://euromail.net/docs/webhooks)
+[SDK guide](https://euromail.net/docs/sdk) · [Sending API](https://euromail.net/docs/sending) · [Webhooks](https://euromail.net/docs/webhooks) · [Source on GitHub](https://github.com/chronis-arcadia/euromail-sdks/tree/main/python) · [Issues](https://github.com/chronis-arcadia/euromail-sdks/issues)
 
 ## Install
 

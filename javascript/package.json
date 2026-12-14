@@ -1,6 +1,6 @@
 {
   "name": "@euromail-net/sdk",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Official EuroMail.net SDK and CLI for transactional email, templates, webhooks and Inbox access in Node.js",
   "license": "MIT",
   "author": "Arcaniz LLC",

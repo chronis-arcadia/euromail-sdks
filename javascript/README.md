@@ -2,7 +2,7 @@
 
 The official [EuroMail.net](https://euromail.net) SDK for Node.js 20.3 and later. Send transactional email, schedule messages, verify webhooks and access authorized Inbox messages. Includes a CLI and TypeScript declarations. The package uses ES modules and has no runtime dependencies.
 
-[SDK guide](https://euromail.net/docs/sdk) · [Sending API](https://euromail.net/docs/sending) · [Webhooks](https://euromail.net/docs/webhooks)
+[SDK guide](https://euromail.net/docs/sdk) · [Sending API](https://euromail.net/docs/sending) · [Webhooks](https://euromail.net/docs/webhooks) · [Source on GitHub](https://github.com/chronis-arcadia/euromail-sdks/tree/main/javascript) · [Issues](https://github.com/chronis-arcadia/euromail-sdks/issues)
 
 ## Install
 

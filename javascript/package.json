@@ -1,0 +1,58 @@
+{
+  "name": "@euromail-net/sdk",
+  "version": "0.2.0",
+  "description": "Official EuroMail.net SDK and CLI for transactional email, templates, webhooks and Inbox access in Node.js",
+  "license": "MIT",
+  "author": "Arcaniz LLC",
+  "homepage": "https://euromail.net",
+  "documentation": "https://euromail.net/docs/sdk",
+  "keywords": [
+    "euromail",
+    "transactional-email",
+    "email-api",
+    "email",
+    "webhooks",
+    "templates",
+    "nodejs",
+    "typescript",
+    "cli"
+  ],
+  "type": "module",
+  "engines": {
+    "node": ">=20.3"
+  },
+  "bin": {
+    "euromail": "cli.mjs"
+  },
+  "files": [
+    "dist/index.js",
+    "dist/index.d.ts",
+    "cli.mjs",
+    "examples/send.mjs",
+    "examples/receiver.mjs",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "types": "./dist/index.d.ts",
+  "sideEffects": false,
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "prepack": "npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.0"
+  }
+}

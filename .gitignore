@@ -1,0 +1,34 @@
+# Local configuration and credentials
+.env
+.env.*
+.npmrc
+.pypirc
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Node.js and TypeScript
+node_modules/
+*.tsbuildinfo
+*.tgz
+coverage/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+*.whl
+*.tar.gz
+
+# Generated releases and local tooling
+dist/
+build/
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
